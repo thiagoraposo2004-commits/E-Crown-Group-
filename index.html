@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a122b" />
+  <meta name="description" content="A E-Crown desenvolve estratégias personalizadas e soluções completas de full commerce para impulsionar seu e-commerce." />
+  <meta property="og:title" content="E-Crown Group — Gestão 360° e Full Commerce" />
+  <meta property="og:description" content="Há mais de 10 anos, impulsionamos vendas on-line com soluções completas de full commerce." />
+  <meta property="og:type" content="website" />
+  <title>E-Crown Group — Full Commerce e Gestão 360°</title>
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" href="./favicon-32x32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="./favicon-192x192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180" />
+  <link rel="preload" href="./assets/fonts/Sabu-Regular.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="./assets/fonts/Sabu-Bold.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="./assets/figma/hero-bg.webp" as="image" type="image/webp" fetchpriority="high" />
+  <link rel="preload" href="./assets/figma/logo-ecrown.png" as="image" type="image/png" fetchpriority="high" />
+  <link rel="preload" href="./assets/figma/laptop-wireframe.webp" as="image" type="image/webp" />
+  <link rel="preload" href="./assets/figma/process-5-steps.webp" as="image" type="image/webp" />
+  <link rel="stylesheet" href="./src/styles.css?v=5" />
+  <script type="module" src="./src/main.js?v=5"></script>
+</head>
+<body>
+  <a class="skip-link" href="#gestao-360">Pular para o conteúdo</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#gestao-360" aria-label="E-Crown Group — voltar ao topo">
+        <img src="./assets/figma/logo-ecrown.png" alt="e-crown" width="204" height="32" loading="eager" decoding="sync" fetchpriority="high" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#gestao-360">Gestão 360°</a>
+        <a href="#negocios">Negócios</a>
+        <a href="#operacoes">Operações</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+        aria-label="Abrir menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navegação móvel" inert>
+      <a href="#gestao-360">Gestão 360°</a>
+      <a href="#negocios">Negócios</a>
+      <a href="#operacoes">Operações</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero" id="gestao-360" aria-labelledby="heroTitle">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-bg-stage" id="heroBg">
+          <img
+            class="hero-bg-img"
+            src="./assets/figma/hero-bg.webp"
+            alt=""
+            width="1280"
+            height="720"
+            loading="eager"
+            decoding="sync"
+            fetchpriority="high"
+          />
+          <video
+            class="hero-bg-video"
+            id="heroVideo"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            poster="./assets/figma/hero-bg.webp"
+            width="1280"
+            height="720"
+          >
+            <source src="./assets/figma/hero-loop.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="hero-ambient-glow"></div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="container hero-content">
+        <h1 class="hero-enter" style="--delay: 0ms" id="heroTitle">
+          SEU E-COMMERCE ENFRENTA<br />
+          PROBLEMAS PARA CRESCER?
+        </h1>
+        <p class="hero-subtitle hero-enter" style="--delay: 110ms">
+          A E-Crown desenvolve estratégias personalizadas<br />
+          para impulsionar seu negócio.
+        </p>
+        <div class="hero-actions hero-enter" style="--delay: 220ms">
+          <a class="btn-outline btn-outline-light" href="#contato">Fale conosco</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ESCALE SEU NEGÓCIO -->
+    <section class="section-light section-scale" id="negocios" aria-labelledby="scaleTitle">
+      <div class="container scale-grid">
+        <div class="scale-media reveal reveal-left" id="scaleVisual">
+          <img
+            src="./assets/figma/laptop-wireframe.webp"
+            alt="Ilustração de loja virtual em notebook — Tudo o que você precisa, em um só lugar"
+            width="960"
+            height="630"
+            loading="eager"
+            decoding="sync"
+          />
+        </div>
+        <div class="scale-copy reveal reveal-right">
+          <h2 class="section-title-dark" id="scaleTitle">ESCALE SEU NEGÓCIO</h2>
+          <p class="scale-text">
+            Há mais de 10 anos, impulsionamos vendas on-line com soluções completas de full commerce.
+            Desenvolvemos e gerenciamos operações sob medida, integrando lojas próprias e marketplaces.
+            Da estratégia à execução, integramos tecnologia, logística, marketing digital, gestão de
+            canais e atendimento em uma única operação.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ENTENDEMOS SUA OPERAÇÃO -->
+    <section class="section-light section-operation" id="operacoes" aria-labelledby="operationTitle">
+      <div class="container">
+        <h2 class="section-title-dark text-center reveal" id="operationTitle">
+          ENTENDEMOS SUA OPERAÇÃO
+        </h2>
+
+        <div class="operation-visual reveal reveal-scale">
+          <img
+            src="./assets/figma/process-5-steps.webp"
+            alt="Cinco etapas integradas: Diagnóstico, Análise, Estratégia, Implementação e Gestão e crescimento"
+            width="1600"
+            height="529"
+            loading="eager"
+            decoding="sync"
+          />
+        </div>
+
+        <ol class="operation-steps">
+          <li class="operation-step reveal" style="--stagger: 0ms">
+            <span class="step-index" aria-hidden="true">01</span>
+            <h3>Diagnóstico</h3>
+            <p>Entendemos seu negócio e identificamos oportunidades digitais.</p>
+          </li>
+          <li class="operation-step reveal" style="--stagger: 80ms">
+            <span class="step-index" aria-hidden="true">02</span>
+            <h3>Análise</h3>
+            <p>Avaliamos mercado, produtos e potencial de vendas.</p>
+          </li>
+          <li class="operation-step reveal" style="--stagger: 160ms">
+            <span class="step-index" aria-hidden="true">03</span>
+            <h3>Estratégia</h3>
+            <p>Planejamos os melhores canais e modelos de operação.</p>
+          </li>
+          <li class="operation-step reveal" style="--stagger: 240ms">
+            <span class="step-index" aria-hidden="true">04</span>
+            <h3>Implementação</h3>
+            <p>Estruturamos lojas virtuais, marketplaces e logística.</p>
+          </li>
+          <li class="operation-step reveal" style="--stagger: 320ms">
+            <span class="step-index" aria-hidden="true">05</span>
+            <h3>Gestão e crescimento</h3>
+            <p>Gerenciamos a operação e impulsionamos suas vendas.</p>
+          </li>
+        </ol>
+
+        <div class="section-cta reveal">
+          <a class="btn-outline btn-outline-dark btn-wide" href="#contato">
+            Leve seu negócio mais longe com a E-Crown
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. O QUE ENTREGAMOS -->
+    <section class="dark-card section-deliver" id="servicos" aria-labelledby="deliverTitle">
+      <div class="container">
+        <h2 class="section-title-mixed-light reveal" id="deliverTitle">
+          <em class="title-thin">O QUE</em> <strong>ENTREGAMOS</strong>
+        </h2>
+
+        <div class="deliver-grid" id="deliverGrid">
+          <article class="deliver-item reveal" style="--stagger: 0ms">
+            <h3>Expertise</h3>
+            <p>Mais vendas com<br />estratégia especializada.</p>
+          </article>
+          <article class="deliver-item reveal" style="--stagger: 70ms">
+            <h3>Time Multidisciplinar</h3>
+            <p>Menos fornecedores, mais<br />soluções integradas.</p>
+          </article>
+          <article class="deliver-item reveal" style="--stagger: 140ms">
+            <h3>Agilidade</h3>
+            <p>Expanda sua operação<br />sem engessar o processo.</p>
+          </article>
+          <article class="deliver-item reveal" style="--stagger: 210ms">
+            <h3>Eficiência</h3>
+            <p>Mais eficiência, menor<br />investimento operacional.</p>
+          </article>
+          <article class="deliver-item reveal" style="--stagger: 280ms">
+            <h3>Conhecimento</h3>
+            <p>Estratégias enriquecidas<br />por múltiplos mercados.</p>
+          </article>
+          <article class="deliver-item reveal" style="--stagger: 350ms">
+            <h3>Resiliência</h3>
+            <p>Seu negócio preparado<br />para mudanças.</p>
+          </article>
+        </div>
+
+        <div class="section-cta reveal">
+          <a class="btn-outline btn-outline-light" href="#contato">Fale conosco</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EMPRESAS QUE ATENDEMOS (MARQUEE CONTÍNUO) -->
+    <section class="section-light section-brands" id="clientes" aria-labelledby="brandsTitle">
+      <div class="container">
+        <h2 class="section-title-dark text-center reveal" id="brandsTitle">
+          EMPRESAS QUE ATENDEMOS
+        </h2>
+      </div>
+
+      <div class="brands-marquee reveal" aria-label="Empresas atendidas pela E-Crown">
+        <div class="brands-track">
+          <div class="brands-group">
+            <span class="brand-item brand-nvidia"><img src="./assets/figma/client-nvidia.webp" alt="NVIDIA Store" width="440" height="174" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-lacie"><img src="./assets/figma/client-lacie.webp" alt="LaCie" width="440" height="187" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-makerbot"><img src="./assets/figma/client-makerbot.webp" alt="MakerBot" width="440" height="94" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-seagate"><img src="./assets/figma/client-seagate.webp" alt="Seagate" width="440" height="138" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-topper"><img src="./assets/figma/client-topper.webp" alt="Topper" width="440" height="290" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-nvidia" aria-hidden="true"><img src="./assets/figma/client-nvidia.webp" alt="" width="440" height="174" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-lacie" aria-hidden="true"><img src="./assets/figma/client-lacie.webp" alt="" width="440" height="187" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-makerbot" aria-hidden="true"><img src="./assets/figma/client-makerbot.webp" alt="" width="440" height="94" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-seagate" aria-hidden="true"><img src="./assets/figma/client-seagate.webp" alt="" width="440" height="138" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-topper" aria-hidden="true"><img src="./assets/figma/client-topper.webp" alt="" width="440" height="290" loading="eager" decoding="async" /></span>
+          </div>
+          <div class="brands-group" aria-hidden="true">
+            <span class="brand-item brand-nvidia"><img src="./assets/figma/client-nvidia.webp" alt="" width="440" height="174" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-lacie"><img src="./assets/figma/client-lacie.webp" alt="" width="440" height="187" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-makerbot"><img src="./assets/figma/client-makerbot.webp" alt="" width="440" height="94" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-seagate"><img src="./assets/figma/client-seagate.webp" alt="" width="440" height="138" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-topper"><img src="./assets/figma/client-topper.webp" alt="" width="440" height="290" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-nvidia"><img src="./assets/figma/client-nvidia.webp" alt="" width="440" height="174" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-lacie"><img src="./assets/figma/client-lacie.webp" alt="" width="440" height="187" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-makerbot"><img src="./assets/figma/client-makerbot.webp" alt="" width="440" height="94" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-seagate"><img src="./assets/figma/client-seagate.webp" alt="" width="440" height="138" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-topper"><img src="./assets/figma/client-topper.webp" alt="" width="440" height="290" loading="eager" decoding="async" /></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. NOSSOS CLIENTES FALAM -->
+    <section class="dark-card section-testimonials" id="depoimentos" aria-labelledby="testimonialsTitle">
+      <div class="container">
+        <h2 class="section-title-light text-center reveal" id="testimonialsTitle">
+          NOSSOS CLIENTES FALAM
+        </h2>
+
+        <div class="testimonials-carousel reveal" id="testimonialsCarousel">
+          <button
+            class="carousel-arrow carousel-prev"
+            id="carouselPrev"
+            type="button"
+            aria-label="Depoimento anterior"
+          >
+            <img src="./assets/figma/arrow-right.png" alt="" width="24" height="41" loading="eager" />
+          </button>
+
+          <div class="testimonials-track" id="testimonialsTrack">
+            <article class="testimonial-card is-active" data-slide="0">
+              <blockquote>
+                “A Logitech confiou na E-CrownGroup toda a sua operação de e-commerce no Brasil!”.
+              </blockquote>
+              <div class="testimonial-author">
+                <img
+                  src="./assets/figma/client-ricardo.webp"
+                  alt="Ricardo Filó"
+                  width="110"
+                  height="110"
+                  loading="eager"
+                  decoding="async"
+                />
+                <div>
+                  <h3>Ricardo Filó</h3>
+                  <p>Head de Marketing da<br />Logitech no Brasil</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card is-active" data-slide="1">
+              <blockquote>
+                “A sinergia que temos com a E-crown tem nos ajudado a entender melhor o complicado
+                mercado brasileiro e ter uma melhor penetração e estratégia neste mercado”.
+              </blockquote>
+              <div class="testimonial-author">
+                <img
+                  src="./assets/figma/client-felipe.webp"
+                  alt="Felipe Rosales"
+                  width="110"
+                  height="110"
+                  loading="eager"
+                  decoding="async"
+                />
+                <div>
+                  <h3>Felipe Rosales</h3>
+                  <p>Country Manager<br />da Makerbot</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button
+            class="carousel-arrow carousel-next"
+            id="carouselNext"
+            type="button"
+            aria-label="Próximo depoimento"
+          >
+            <img src="./assets/figma/arrow-right.png" alt="" width="24" height="41" loading="eager" />
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="carouselDots" aria-label="Selecionar depoimento">
+          <button type="button" class="is-active" data-dot="0" aria-label="Depoimento 1"></button>
+          <button type="button" data-dot="1" aria-label="Depoimento 2"></button>
+        </div>
+
+        <div class="section-cta reveal">
+          <a class="btn-outline btn-outline-light" href="#contato">Fale conosco</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. OFERTAMOS ESTRUTURA E SEGURANÇA (100% CENTRALIZADO E LOGOS UNIFORMES) -->
+    <section class="section-light section-structure" id="estrutura" aria-labelledby="structureTitle">
+      <div class="container">
+        <h2 class="section-title-mixed-dark text-center reveal" id="structureTitle">
+          <em class="title-thin">OFERTAMOS</em> <strong>ESTRUTURA</strong>
+          <em class="title-thin">E</em> <strong>SEGURANÇA</strong>
+        </h2>
+        <p class="structure-subtitle text-center reveal">
+          Aprimoramos sua operação com base em um sistema<br />
+          que fornece segurança, produtividade e controle.
+        </p>
+
+        <div class="partners-grid">
+          <article class="partner-card partner-card-wide reveal" style="--stagger: 0ms">
+            <h3 class="partner-label">Plataformas</h3>
+            <ul class="partner-logo-list">
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/vtex.webp" alt="VTEX" width="199" height="76" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/magento.webp" alt="Magento" width="234" height="69" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/shopify.webp" alt="Shopify" width="222" height="67" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./assets/figma/partners/nopcommerce.webp" alt="nopCommerce" width="243" height="48" loading="eager" decoding="async" /></li>
+            </ul>
+          </article>
+
+          <article class="partner-card partner-card-wide reveal" style="--stagger: 60ms">
+            <h3 class="partner-label">Marketing Digital</h3>
+            <ul class="partner-logo-list">
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/google-partner.webp" alt="Google Premier Partner" width="173" height="62" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./assets/figma/partners/allin.webp" alt="All iN Marketing Cloud" width="159" height="89" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/facebook-partners.webp" alt="Facebook Marketing Partners" width="213" height="58" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/google-analytics.webp" alt="Google Analytics" width="181" height="63" loading="eager" decoding="async" /></li>
+            </ul>
+          </article>
+
+          <article class="partner-card partner-card-wide reveal" style="--stagger: 120ms">
+            <h3 class="partner-label">Marketplace</h3>
+            <ul class="partner-logo-list">
+              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./assets/figma/partners/b2w.webp" alt="B2W Digital" width="118" height="114" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./assets/figma/partners/viavarejo.webp" alt="Via Varejo" width="231" height="114" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/mercadolivre.webp" alt="Mercado Livre" width="275" height="73" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/amazon.webp" alt="Amazon" width="235" height="72" loading="eager" decoding="async" /></li>
+            </ul>
+          </article>
+
+          <article class="partner-card reveal" style="--stagger: 180ms">
+            <h3 class="partner-label">Pagamento</h3>
+            <ul class="partner-logo-list">
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/mercadopago.webp" alt="Mercado Pago" width="300" height="77" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/yapay.webp" alt="Yapay" width="212" height="61" loading="eager" decoding="async" /></li>
+            </ul>
+          </article>
+
+          <article class="partner-card reveal" style="--stagger: 220ms">
+            <h3 class="partner-label">Frete</h3>
+            <ul class="partner-logo-list">
+              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./assets/figma/partners/correios.webp" alt="Correios" width="362" height="74" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./assets/figma/partners/frenet.webp" alt="Frenet" width="184" height="138" loading="eager" decoding="async" /></li>
+            </ul>
+          </article>
+
+          <article class="partner-card reveal" style="--stagger: 260ms">
+            <h3 class="partner-label">Segurança</h3>
+            <ul class="partner-logo-list">
+              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./assets/figma/partners/site-blindado.webp" alt="Site Blindado" width="460" height="92" loading="eager" decoding="async" /></li>
+            </ul>
+          </article>
+
+          <article class="partner-card reveal" style="--stagger: 300ms">
+            <h3 class="partner-label">Infraestrutura</h3>
+            <ul class="partner-logo-list">
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/aws.webp" alt="Amazon Web Services" width="252" height="95" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./assets/figma/partners/google-cloud.webp" alt="Google Cloud" width="328" height="59" loading="eager" decoding="async" /></li>
+            </ul>
+          </article>
+
+          <article class="partner-card partner-card-center reveal" style="--stagger: 340ms">
+            <h3 class="partner-label">Data Center</h3>
+            <ul class="partner-logo-list">
+              <li class="partner-logo-slot"><img src="./assets/figma/partners/abcomm.webp" alt="ABCOMM" width="353" height="93" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./assets/figma/partners/abrinq.webp" alt="Fundação Abrinq" width="241" height="185" loading="eager" decoding="async" /></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. CONTATO + RODAPÉ -->
+  <footer class="dark-card dark-card-footer section-contact" id="contato" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-copy reveal reveal-left">
+          <h2 id="contactTitle">
+            Venha transformar seu<br />
+            negócio com a <span class="nowrap">E-Crown!</span>
+          </h2>
+          <p>
+            Preencha com seus dados<br />
+            e entraremos em contato.
+          </p>
+        </div>
+
+        <form class="contact-form reveal reveal-right" id="contactForm" novalidate>
+          <div class="field">
+            <label class="sr-only" for="leadName">Nome</label>
+            <input
+              id="leadName"
+              name="name"
+              type="text"
+              placeholder="NOME*"
+              autocomplete="name"
+              required
+            />
+          </div>
+          <div class="field">
+            <label class="sr-only" for="leadWhatsapp">WhatsApp</label>
+            <input
+              id="leadWhatsapp"
+              name="whatsapp"
+              type="tel"
+              placeholder="WHATSAPP*"
+              autocomplete="tel"
+              required
+            />
+          </div>
+          <div class="field">
+            <label class="sr-only" for="leadEmail">E-mail</label>
+            <input
+              id="leadEmail"
+              name="email"
+              type="email"
+              placeholder="E-MAIL*"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+
+          <div class="form-submit">
+            <button class="btn-outline btn-outline-light btn-form" type="submit">
+              Fale Conosco
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div class="footer-bar">
+        <a class="footer-brand" href="#gestao-360" aria-label="E-Crown Group — início">
+          <img src="./assets/figma/logo-ecrown.png" alt="e-crown" width="204" height="32" loading="eager" />
+        </a>
+
+        <div class="footer-legal">
+          <strong>© 2026 E-CROWN GROUP.</strong>
+          <span>Todos os direitos reservados.</span>
+        </div>
+
+        <div class="footer-social" aria-label="Redes sociais da E-Crown Group">
+          <a href="#contato" data-social="Facebook" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02Z"/>
+            </svg>
+          </a>
+          <a href="#contato" data-social="Instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6Zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/>
+            </svg>
+          </a>
+          <a href="#contato" data-social="YouTube" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42a2.5 2.5 0 0 0-1.76 1.77C2 8.76 2 12 2 12s0 3.24.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.24 22 12 22 12s0-3.24-.42-4.81ZM10 15V9l5.2 3-5.2 3Z"/>
+            </svg>
+          </a>
+          <a href="#contato" data-social="LinkedIn" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14Zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75ZM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68Zm1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
