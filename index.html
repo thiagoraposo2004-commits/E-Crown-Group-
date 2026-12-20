@@ -13,14 +13,14 @@
   <link rel="icon" href="./favicon-32x32.png" type="image/png" sizes="32x32" />
   <link rel="icon" href="./favicon-192x192.png" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180" />
-  <link rel="preload" href="./assets/fonts/Sabu-Regular.otf" as="font" type="font/otf" crossorigin />
-  <link rel="preload" href="./assets/fonts/Sabu-Bold.otf" as="font" type="font/otf" crossorigin />
-  <link rel="preload" href="./assets/figma/hero-bg.webp" as="image" type="image/webp" fetchpriority="high" />
-  <link rel="preload" href="./assets/figma/logo-ecrown.png" as="image" type="image/png" fetchpriority="high" />
-  <link rel="preload" href="./assets/figma/laptop-wireframe.webp" as="image" type="image/webp" />
-  <link rel="preload" href="./assets/figma/process-5-steps.webp" as="image" type="image/webp" />
-  <link rel="stylesheet" href="./src/styles.css?v=5" />
-  <script type="module" src="./src/main.js?v=5"></script>
+  <link rel="preload" href="./Sabu-Regular.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="./Sabu-Bold.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="./hero-bg.webp" as="image" type="image/webp" fetchpriority="high" />
+  <link rel="preload" href="./logo-ecrown.png" as="image" type="image/png" fetchpriority="high" />
+  <link rel="preload" href="./laptop-wireframe.webp" as="image" type="image/webp" />
+  <link rel="preload" href="./process-5-steps.webp" as="image" type="image/webp" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="module" src="./main.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#gestao-360">Pular para o conteúdo</a>
@@ -28,7 +28,7 @@
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a class="brand" href="#gestao-360" aria-label="E-Crown Group — voltar ao topo">
-        <img src="./assets/figma/logo-ecrown.png" alt="e-crown" width="204" height="32" loading="eager" decoding="sync" fetchpriority="high" />
+        <img src="./logo-ecrown.png" alt="e-crown" width="204" height="32" loading="eager" decoding="sync" fetchpriority="high" />
       </a>
 
       <nav class="desktop-nav" aria-label="Navegação principal">
@@ -73,7 +73,7 @@
         <div class="hero-bg-stage" id="heroBg">
           <img
             class="hero-bg-img"
-            src="./assets/figma/hero-bg.webp"
+            src="./hero-bg.webp"
             alt=""
             width="1280"
             height="720"
@@ -89,11 +89,11 @@
             loop
             playsinline
             preload="auto"
-            poster="./assets/figma/hero-bg.webp"
+            poster="./hero-bg.webp"
             width="1280"
             height="720"
           >
-            <source src="./assets/figma/hero-loop.mp4" type="video/mp4" />
+            <source src="./hero-loop.mp4" type="video/mp4" />
           </video>
         </div>
         <div class="hero-ambient-glow"></div>
@@ -120,7 +120,7 @@
       <div class="container scale-grid">
         <div class="scale-media reveal reveal-left" id="scaleVisual">
           <img
-            src="./assets/figma/laptop-wireframe.webp"
+            src="./laptop-wireframe.webp"
             alt="Ilustração de loja virtual em notebook — Tudo o que você precisa, em um só lugar"
             width="960"
             height="630"
@@ -149,7 +149,7 @@
 
         <div class="operation-visual reveal reveal-scale">
           <img
-            src="./assets/figma/process-5-steps.webp"
+            src="./process-5-steps.webp"
             alt="Cinco etapas integradas: Diagnóstico, Análise, Estratégia, Implementação e Gestão e crescimento"
             width="1600"
             height="529"
@@ -245,28 +245,28 @@
       <div class="brands-marquee reveal" aria-label="Empresas atendidas pela E-Crown">
         <div class="brands-track">
           <div class="brands-group">
-            <span class="brand-item brand-nvidia"><img src="./assets/figma/client-nvidia.webp" alt="NVIDIA Store" width="440" height="174" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-lacie"><img src="./assets/figma/client-lacie.webp" alt="LaCie" width="440" height="187" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-makerbot"><img src="./assets/figma/client-makerbot.webp" alt="MakerBot" width="440" height="94" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-seagate"><img src="./assets/figma/client-seagate.webp" alt="Seagate" width="440" height="138" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-topper"><img src="./assets/figma/client-topper.webp" alt="Topper" width="440" height="290" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-nvidia" aria-hidden="true"><img src="./assets/figma/client-nvidia.webp" alt="" width="440" height="174" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-lacie" aria-hidden="true"><img src="./assets/figma/client-lacie.webp" alt="" width="440" height="187" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-makerbot" aria-hidden="true"><img src="./assets/figma/client-makerbot.webp" alt="" width="440" height="94" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-seagate" aria-hidden="true"><img src="./assets/figma/client-seagate.webp" alt="" width="440" height="138" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-topper" aria-hidden="true"><img src="./assets/figma/client-topper.webp" alt="" width="440" height="290" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-nvidia"><img src="./client-nvidia.webp" alt="NVIDIA Store" width="440" height="174" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-lacie"><img src="./client-lacie.webp" alt="LaCie" width="440" height="187" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-makerbot"><img src="./client-makerbot.webp" alt="MakerBot" width="440" height="94" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-seagate"><img src="./client-seagate.webp" alt="Seagate" width="440" height="138" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-topper"><img src="./client-topper.webp" alt="Topper" width="440" height="290" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-nvidia" aria-hidden="true"><img src="./client-nvidia.webp" alt="" width="440" height="174" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-lacie" aria-hidden="true"><img src="./client-lacie.webp" alt="" width="440" height="187" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-makerbot" aria-hidden="true"><img src="./client-makerbot.webp" alt="" width="440" height="94" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-seagate" aria-hidden="true"><img src="./client-seagate.webp" alt="" width="440" height="138" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-topper" aria-hidden="true"><img src="./client-topper.webp" alt="" width="440" height="290" loading="eager" decoding="async" /></span>
           </div>
           <div class="brands-group" aria-hidden="true">
-            <span class="brand-item brand-nvidia"><img src="./assets/figma/client-nvidia.webp" alt="" width="440" height="174" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-lacie"><img src="./assets/figma/client-lacie.webp" alt="" width="440" height="187" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-makerbot"><img src="./assets/figma/client-makerbot.webp" alt="" width="440" height="94" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-seagate"><img src="./assets/figma/client-seagate.webp" alt="" width="440" height="138" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-topper"><img src="./assets/figma/client-topper.webp" alt="" width="440" height="290" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-nvidia"><img src="./assets/figma/client-nvidia.webp" alt="" width="440" height="174" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-lacie"><img src="./assets/figma/client-lacie.webp" alt="" width="440" height="187" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-makerbot"><img src="./assets/figma/client-makerbot.webp" alt="" width="440" height="94" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-seagate"><img src="./assets/figma/client-seagate.webp" alt="" width="440" height="138" loading="eager" decoding="async" /></span>
-            <span class="brand-item brand-topper"><img src="./assets/figma/client-topper.webp" alt="" width="440" height="290" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-nvidia"><img src="./client-nvidia.webp" alt="" width="440" height="174" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-lacie"><img src="./client-lacie.webp" alt="" width="440" height="187" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-makerbot"><img src="./client-makerbot.webp" alt="" width="440" height="94" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-seagate"><img src="./client-seagate.webp" alt="" width="440" height="138" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-topper"><img src="./client-topper.webp" alt="" width="440" height="290" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-nvidia"><img src="./client-nvidia.webp" alt="" width="440" height="174" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-lacie"><img src="./client-lacie.webp" alt="" width="440" height="187" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-makerbot"><img src="./client-makerbot.webp" alt="" width="440" height="94" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-seagate"><img src="./client-seagate.webp" alt="" width="440" height="138" loading="eager" decoding="async" /></span>
+            <span class="brand-item brand-topper"><img src="./client-topper.webp" alt="" width="440" height="290" loading="eager" decoding="async" /></span>
           </div>
         </div>
       </div>
@@ -286,7 +286,7 @@
             type="button"
             aria-label="Depoimento anterior"
           >
-            <img src="./assets/figma/arrow-right.png" alt="" width="24" height="41" loading="eager" />
+            <img src="./arrow-right.png" alt="" width="24" height="41" loading="eager" />
           </button>
 
           <div class="testimonials-track" id="testimonialsTrack">
@@ -296,7 +296,7 @@
               </blockquote>
               <div class="testimonial-author">
                 <img
-                  src="./assets/figma/client-ricardo.webp"
+                  src="./client-ricardo.webp"
                   alt="Ricardo Filó"
                   width="110"
                   height="110"
@@ -317,7 +317,7 @@
               </blockquote>
               <div class="testimonial-author">
                 <img
-                  src="./assets/figma/client-felipe.webp"
+                  src="./client-felipe.webp"
                   alt="Felipe Rosales"
                   width="110"
                   height="110"
@@ -338,7 +338,7 @@
             type="button"
             aria-label="Próximo depoimento"
           >
-            <img src="./assets/figma/arrow-right.png" alt="" width="24" height="41" loading="eager" />
+            <img src="./arrow-right.png" alt="" width="24" height="41" loading="eager" />
           </button>
         </div>
 
@@ -369,69 +369,69 @@
           <article class="partner-card partner-card-wide reveal" style="--stagger: 0ms">
             <h3 class="partner-label">Plataformas</h3>
             <ul class="partner-logo-list">
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/vtex.webp" alt="VTEX" width="199" height="76" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/magento.webp" alt="Magento" width="234" height="69" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/shopify.webp" alt="Shopify" width="222" height="67" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./assets/figma/partners/nopcommerce.webp" alt="nopCommerce" width="243" height="48" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-vtex.webp" alt="VTEX" width="199" height="76" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-magento.webp" alt="Magento" width="234" height="69" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-shopify.webp" alt="Shopify" width="222" height="67" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./partner-nopcommerce.webp" alt="nopCommerce" width="243" height="48" loading="eager" decoding="async" /></li>
             </ul>
           </article>
 
           <article class="partner-card partner-card-wide reveal" style="--stagger: 60ms">
             <h3 class="partner-label">Marketing Digital</h3>
             <ul class="partner-logo-list">
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/google-partner.webp" alt="Google Premier Partner" width="173" height="62" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./assets/figma/partners/allin.webp" alt="All iN Marketing Cloud" width="159" height="89" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/facebook-partners.webp" alt="Facebook Marketing Partners" width="213" height="58" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/google-analytics.webp" alt="Google Analytics" width="181" height="63" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-google-partner.webp" alt="Google Premier Partner" width="173" height="62" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./partner-allin.webp" alt="All iN Marketing Cloud" width="159" height="89" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-facebook-partners.webp" alt="Facebook Marketing Partners" width="213" height="58" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-google-analytics.webp" alt="Google Analytics" width="181" height="63" loading="eager" decoding="async" /></li>
             </ul>
           </article>
 
           <article class="partner-card partner-card-wide reveal" style="--stagger: 120ms">
             <h3 class="partner-label">Marketplace</h3>
             <ul class="partner-logo-list">
-              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./assets/figma/partners/b2w.webp" alt="B2W Digital" width="118" height="114" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./assets/figma/partners/viavarejo.webp" alt="Via Varejo" width="231" height="114" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/mercadolivre.webp" alt="Mercado Livre" width="275" height="73" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/amazon.webp" alt="Amazon" width="235" height="72" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./partner-b2w.webp" alt="B2W Digital" width="118" height="114" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./partner-viavarejo.webp" alt="Via Varejo" width="231" height="114" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-mercadolivre.webp" alt="Mercado Livre" width="275" height="73" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-amazon.webp" alt="Amazon" width="235" height="72" loading="eager" decoding="async" /></li>
             </ul>
           </article>
 
           <article class="partner-card reveal" style="--stagger: 180ms">
             <h3 class="partner-label">Pagamento</h3>
             <ul class="partner-logo-list">
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/mercadopago.webp" alt="Mercado Pago" width="300" height="77" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/yapay.webp" alt="Yapay" width="212" height="61" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-mercadopago.webp" alt="Mercado Pago" width="300" height="77" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-yapay.webp" alt="Yapay" width="212" height="61" loading="eager" decoding="async" /></li>
             </ul>
           </article>
 
           <article class="partner-card reveal" style="--stagger: 220ms">
             <h3 class="partner-label">Frete</h3>
             <ul class="partner-logo-list">
-              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./assets/figma/partners/correios.webp" alt="Correios" width="362" height="74" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./assets/figma/partners/frenet.webp" alt="Frenet" width="184" height="138" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./partner-correios.webp" alt="Correios" width="362" height="74" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./partner-frenet.webp" alt="Frenet" width="184" height="138" loading="eager" decoding="async" /></li>
             </ul>
           </article>
 
           <article class="partner-card reveal" style="--stagger: 260ms">
             <h3 class="partner-label">Segurança</h3>
             <ul class="partner-logo-list">
-              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./assets/figma/partners/site-blindado.webp" alt="Site Blindado" width="460" height="92" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./partner-site-blindado.webp" alt="Site Blindado" width="460" height="92" loading="eager" decoding="async" /></li>
             </ul>
           </article>
 
           <article class="partner-card reveal" style="--stagger: 300ms">
             <h3 class="partner-label">Infraestrutura</h3>
             <ul class="partner-logo-list">
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/aws.webp" alt="Amazon Web Services" width="252" height="95" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./assets/figma/partners/google-cloud.webp" alt="Google Cloud" width="328" height="59" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-aws.webp" alt="Amazon Web Services" width="252" height="95" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-wide"><img src="./partner-google-cloud.webp" alt="Google Cloud" width="328" height="59" loading="eager" decoding="async" /></li>
             </ul>
           </article>
 
           <article class="partner-card partner-card-center reveal" style="--stagger: 340ms">
             <h3 class="partner-label">Data Center</h3>
             <ul class="partner-logo-list">
-              <li class="partner-logo-slot"><img src="./assets/figma/partners/abcomm.webp" alt="ABCOMM" width="353" height="93" loading="eager" decoding="async" /></li>
-              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./assets/figma/partners/abrinq.webp" alt="Fundação Abrinq" width="241" height="185" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot"><img src="./partner-abcomm.webp" alt="ABCOMM" width="353" height="93" loading="eager" decoding="async" /></li>
+              <li class="partner-logo-slot partner-logo-slot-tall"><img src="./partner-abrinq.webp" alt="Fundação Abrinq" width="241" height="185" loading="eager" decoding="async" /></li>
             </ul>
           </article>
         </div>
@@ -501,7 +501,7 @@
 
       <div class="footer-bar">
         <a class="footer-brand" href="#gestao-360" aria-label="E-Crown Group — início">
-          <img src="./assets/figma/logo-ecrown.png" alt="e-crown" width="204" height="32" loading="eager" />
+          <img src="./logo-ecrown.png" alt="e-crown" width="204" height="32" loading="eager" />
         </a>
 
         <div class="footer-legal">
