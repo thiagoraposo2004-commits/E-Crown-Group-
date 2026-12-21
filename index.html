@@ -96,23 +96,39 @@
             <source src="./hero-loop.mp4" type="video/mp4" />
           </video>
         </div>
+        <div class="hero-grid-aura"></div>
         <div class="hero-ambient-glow"></div>
         <div class="hero-vignette"></div>
       </div>
 
       <div class="container hero-content">
-        <h1 class="hero-enter" style="--delay: 0ms" id="heroTitle">
+        <span class="hero-accent-bar hero-enter" style="--delay: 0ms" aria-hidden="true"></span>
+        <h1 class="hero-enter" style="--delay: 60ms" id="heroTitle">
           SEU E-COMMERCE ENFRENTA<br />
           PROBLEMAS PARA CRESCER?
         </h1>
-        <p class="hero-subtitle hero-enter" style="--delay: 110ms">
+        <p class="hero-subtitle hero-enter" style="--delay: 150ms">
           A E-Crown desenvolve estratégias personalizadas<br />
           para impulsionar seu negócio.
         </p>
-        <div class="hero-actions hero-enter" style="--delay: 220ms">
-          <a class="btn-outline btn-outline-light" href="#contato">Fale conosco</a>
+        <div class="hero-actions hero-enter" style="--delay: 240ms">
+          <a class="btn-outline btn-hero-cta" href="#contato">
+            <span class="btn-hero-label">Fale conosco</span>
+            <span class="btn-hero-arrow" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 10h11" />
+                <path d="M10.5 5l5 5-5 5" />
+              </svg>
+            </span>
+          </a>
         </div>
       </div>
+
+      <a class="hero-scroll-cue" href="#negocios" aria-label="Rolar para conhecer mais">
+        <span class="hero-scroll-mouse" aria-hidden="true">
+          <span class="hero-scroll-dot"></span>
+        </span>
+      </a>
     </section>
 
     <!-- 2. ESCALE SEU NEGÓCIO -->
